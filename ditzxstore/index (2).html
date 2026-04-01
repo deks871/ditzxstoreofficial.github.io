@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>DitzXStoreOfficial</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<div class="logo">DitzXStoreOfficial</div>
+</header>
+
+<div class="banner">
+<h1>Mobile Legends Top Up</h1>
+<p>Proses cepat • Aman • Murah</p>
+</div>
+
+<div class="container">
+
+<h2>1. Masukkan User ID</h2>
+
+<div class="userid">
+<input type="text" id="userid" placeholder="User ID">
+<input type="text" id="server" placeholder="Server">
+</div>
+
+<h2>2. Pilih Diamond</h2>
+
+<div class="diamond-grid">
+
+<div class="diamond" onclick="pilih(this,25000,'86 Diamond')">
+<h3>86 Diamond</h3>
+<p>Rp25.000</p>
+</div>
+
+<div class="diamond" onclick="pilih(this,50000,'172 Diamond')">
+<h3>172 Diamond</h3>
+<p>Rp50.000</p>
+</div>
+
+<div class="diamond" onclick="pilih(this,75000,'257 Diamond')">
+<h3>257 Diamond</h3>
+<p>Rp75.000</p>
+</div>
+
+<div class="diamond" onclick="pilih(this,150000,'514 Diamond')">
+<h3>514 Diamond</h3>
+<p>Rp150.000</p>
+</div>
+
+</div>
+
+<h2>3. Metode Pembayaran</h2>
+
+<select id="pay">
+<option>DANA</option>
+<option>OVO</option>
+<option>GoPay</option>
+<option>QRIS</option>
+</select>
+
+<h2>Ringkasan</h2>
+
+<div class="summary">
+<p>Produk: <span id="produk">-</span></p>
+<p>Total: Rp <span id="harga">0</span></p>
+</div>
+
+<button onclick="checkout()">Checkout</button>
+
+</div>
+
+<!-- popup invoice -->
+
+<div id="popup" class="popup">
+<div class="popup-content">
+
+<h2>Invoice</h2>
+
+<p id="invoice"></p>
+
+<button onclick="tutup()">Tutup</button>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
